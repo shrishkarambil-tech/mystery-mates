@@ -10,7 +10,7 @@
 <div class="panel"><h3>💬 Team message board</h3><div id="chatlog" class="chatlog" aria-live="polite"></div><div id="quickChat" class="row" style="margin-top:10px"><button class="secondary" data-message="I found a clue!">I found a clue!</button><button class="secondary" data-message="Let's check the sequence.">Check sequence</button><button class="secondary" data-message="Any ideas?">Any ideas?</button><button class="secondary" data-message="Great teamwork!">Great teamwork!</button></div></div><p id="connectionState" class="muted">Connecting…</p><div id="win" class="panel hidden" style="text-align:center"><div style="font-size:48px">🎉</div><h2>The clocktower is open!</h2><p>You solved the case together. Excellent detective work!</p></div></section>
 <p class="footer">Family-friendly cooperative puzzles · No accounts, voice/video, photos, location access or open public matchmaking. Play privately with people you know. If uncomfortable, leave and tell a trusted adult.</p></main>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script>
-const SUPABASE_URL="YOUR_SUPABASE_URL",SUPABASE_ANON_KEY="YOUR_SUPABASE_ANON_KEY",ANS={1:["clock"],2:["32"],3:["star"]};
+const SUPABASE_URL="https://lqvqnybiomvkqqaxtipj.supabase.co",SUPABASE_ANON_KEY="sb_publishable_bhZGqucC009Jmj_dWf-Tnw_8mmtS_aS",ANS={1:["clock"],2:["32"],3:["star"]};
 const $=id=>document.getElementById(id);let client,channel,room="",player="",solved=new Set(),joined=false;
 function status(t,bad=false){$("setupStatus").textContent=t;$("setupStatus").classList.toggle("error",bad)}
 function cleanCode(s){return s.toUpperCase().replace(/[^A-Z0-9]/g,"").slice(0,5)}
